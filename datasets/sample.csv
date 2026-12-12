@@ -1,0 +1,51 @@
+OrderID,CustomerName,Product,Category,Quantity,Price,OrderDate,Shipped,Country
+1001,John Smith,Laptop,Electronics,1,1200.0,2024-06-01,Yes,USA
+1002,Sarah Lee,Headphones,Electronics,2,150.0,2024-06-03,No,Canada
+1003,Ali Khan,Office Chair,Furniture,1,300.0,2024-06-04,Yes,UAE
+1004,Alice Wong,Desk Lamp,Furniture,3,45.0,2024-06-05,Yes,Singapore
+1005,Carlos Mendez,Keyboard,Electronics,2,80.0,2024-06-06,No,Mexico
+1006,Nora Ibrahim,Notebook,Stationery,5,5.0,2024-06-07,Yes,UAE
+1007,Emily Davis,Standing Desk,Furniture,1,450.0,2024-06-08,Yes,UK
+1008,James Park,Monitor,Electronics,2,220.0,2024-06-09,No,South Korea
+1009,Maria Rossi,Pen,Stationery,10,1.5,2024-06-10,Yes,Italy
+1010,Takeshi Nakamura,Mouse,Electronics,1,35.0,2024-06-11,Yes,Japan
+1011,Sophie Martin,Webcam,Electronics,1,85.0,2024-06-12,Yes,France
+1012,Raj Patel,File Cabinet,Furniture,2,180.0,2024-06-13,No,India
+1013,Emma Wilson,Stapler,Stationery,3,12.0,2024-06-14,Yes,Australia
+1014,Diego Rodriguez,USB Drive,Electronics,5,25.0,2024-06-15,Yes,Spain
+1015,Lisa Chen,Bookshelf,Furniture,1,280.0,2024-06-16,No,China
+1016,Ahmed Hassan,Printer Paper,Stationery,20,8.0,2024-06-17,Yes,Egypt
+1017,Anna Kowalski,Wireless Mouse,Electronics,2,45.0,2024-06-18,Yes,Poland
+1018,Lucas Silva,Organizer,Furniture,1,65.0,2024-06-19,No,Brazil
+1019,Yuka Tanaka,Calculator,Electronics,1,15.0,2024-06-20,Yes,Japan
+1020,Fatima Al-Sayed,Headphones,Electronics,1,150.0,2024-06-21,Yes,Saudi Arabia
+1021,David Cohen,Desk Lamp,Furniture,2,45.0,2024-06-22,No,Israel
+1022,Chloe Dubois,Notebook,Stationery,4,5.0,2024-06-23,Yes,France
+1023,Oliver Smith,Standing Desk,Furniture,1,450.0,2024-06-24,Yes,UK
+1024,Elena Popova,Monitor,Electronics,1,220.0,2024-06-25,Yes,Russia
+1025,Min-Jun Kim,Keyboard,Electronics,2,80.0,2024-06-26,No,South Korea
+1026,Amara Okafor,Office Chair,Furniture,1,300.0,2024-06-27,Yes,Nigeria
+1027,Liam Johnson,Laptop,Electronics,1,1200.0,2024-06-28,Yes,USA
+1028,Sofia Martinez,Stapler,Stationery,2,12.0,2024-06-29,No,Mexico
+1029,Aarav Sharma,USB Drive,Electronics,10,25.0,2024-06-30,Yes,India
+1030,Emma Brown,File Cabinet,Furniture,1,180.0,2024-07-01,Yes,Canada
+1031,Zainab Bihi,Pen,Stationery,15,1.5,2024-07-02,Yes,Kenya
+1032,Hans Mueller,Wireless Mouse,Electronics,3,45.0,2024-07-03,No,Germany
+1033,Giulia Bianchi,Bookshelf,Furniture,1,280.0,2024-07-04,Yes,Italy
+1034,Ivan Petrov,Webcam,Electronics,2,85.0,2024-07-05,Yes,Russia
+1035,Siti Aminah,Organizer,Furniture,5,65.0,2024-07-06,No,Malaysia
+1036,Thomas Wright,Printer Paper,Stationery,8,8.0,2024-07-07,Yes,UK
+1037,Mia Wong,Calculator,Electronics,2,15.0,2024-07-08,Yes,Singapore
+1038,Lucas Jensen,Office Chair,Furniture,1,300.0,2024-07-09,Yes,Denmark
+1039,Aisha Mwangi,Notebook,Stationery,6,5.0,2024-07-10,No,Kenya
+1040,Mateo Fernandez,Laptop,Electronics,1,1200.0,2024-07-11,Yes,Argentina
+1041,Jack Miller,Headphones,Electronics,1,150.0,2024-07-12,Yes,USA
+1042,Olivia Taylor,Desk Lamp,Furniture,3,45.0,2024-07-13,Yes,Australia
+1043,Arjun Nair,Standing Desk,Furniture,1,450.0,2024-07-14,No,India
+1044,Camille Laurent,Monitor,Electronics,1,220.0,2024-07-15,Yes,France
+1045,Santiago Gomez,Keyboard,Electronics,2,80.0,2024-07-16,Yes,Colombia
+1046,Yuki Sato,Pen,Stationery,25,1.5,2024-07-17,Yes,Japan
+1047,Zara Ahmed,File Cabinet,Furniture,1,180.0,2024-07-18,No,UAE
+1048,Noah Clark,USB Drive,Electronics,4,25.0,2024-07-19,Yes,UK
+1049,Freja Nielsen,Stapler,Stationery,2,12.0,2024-07-20,Yes,Denmark
+1050,Leo Santos,Wireless Mouse,Electronics,5,45.0,2024-07-21,No,Brazil
